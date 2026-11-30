@@ -3,18 +3,18 @@ class Solution:
         if source == destination:
             return True
         graph = defaultdict(list)
-        print(edges)
-        for i, j in edges:
-            graph[i].append(j)
-            graph[j].append(i)
-        q = [source]
-        visited = {source}
+        vis = {source}
+        for par, child in edges:
+            graph[par].append(child)
+            graph[child].append(par)
+        q = deque([source])
+        #print(graph)
         while q:
-            node = q.pop(0)
-            for j in graph[node]:
-                if j == destination:
+            node = q.popleft()
+            for nei in graph[node]:
+                if nei == destination:
                     return True
-                if j not in visited:
-                    q.append(j)
-                    visited.add(j)
+                if nei not in vis:
+                    q.append(nei)
+                    vis.add(nei)
         return False
