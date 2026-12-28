@@ -2,24 +2,21 @@ class Solution:
     def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
         pre = defaultdict(list)
 
-        for c, p in prerequisites:
-            pre[c].append(p)
+        for course, p in prerequisites:
+            pre[course].append(p)
         taken = set()
-
-        def dfs(c):
-            if not pre[c]:
+        def dfs(course):
+            if not pre[course]:
                 return True
-            if c in taken:
+            if course in taken:
                 return False
-            taken.add(c)
-
-            for p in pre[c]:
-                if not dfs(p):
+            taken.add(course)
+            for c in pre[course]:
+                if not dfs(c):
                     return False
-            pre[c] = []
+            pre[course] = []
             return True
-
-        for course in range(numCourses):
-            if not dfs(course):
+        for i in range(numCourses):
+            if not dfs(i):
                 return False
         return True
