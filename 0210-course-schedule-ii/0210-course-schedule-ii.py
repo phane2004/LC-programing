@@ -1,28 +1,29 @@
 class Solution:
     def findOrder(self, numCourses: int, prerequisites: list[list[int]]) -> list[int]:
         pre = defaultdict(list)
-
+        res = []
+        taken = set()
+        path = set()
         for c, p in prerequisites:
             pre[c].append(p)
-        vis = set()
-        path = set()
-        res = []
+
         def dfs(c):
             if c in path:
-                return True
-            if c in vis:
                 return False
-            vis.add(c)
+            if c in taken:
+                return True
+            taken.add(c)
             path.add(c)
             for p in pre[c]:
-                if dfs(p):
-                    return True
+                if not dfs(p):
+                    return False
             path.remove(c)
             res.append(c)
-            return False
+            return True
 
-        for course in range(numCourses):
-            if dfs(course):
+        for cou in range(numCourses):
+            if not dfs(cou):
                 return []
         
+        #print(res)
         return res
