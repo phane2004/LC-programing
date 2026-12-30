@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/phane2004/LC-programing/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0127-word-ladder](https://github.com/phane2004/LC-programing/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/phane2004/LC-programing/tree/master/0133-clone-graph) |
 | [0387-first-unique-character-in-a-string](https://github.com/phane2004/LC-programing/tree/master/0387-first-unique-character-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/phane2004/LC-programing/tree/master/0523-continuous-subarray-sum) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/phane2004/LC-programing/tree/master/0032-longest-valid-parentheses) |
 | [0091-decode-ways](https://github.com/phane2004/LC-programing/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/phane2004/LC-programing/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/phane2004/LC-programing/tree/master/0127-word-ladder) |
 | [0165-compare-version-numbers](https://github.com/phane2004/LC-programing/tree/master/0165-compare-version-numbers) |
 | [0301-remove-invalid-parentheses](https://github.com/phane2004/LC-programing/tree/master/0301-remove-invalid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/phane2004/LC-programing/tree/master/0387-first-unique-character-in-a-string) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/phane2004/LC-programing/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/phane2004/LC-programing/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/phane2004/LC-programing/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/phane2004/LC-programing/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/phane2004/LC-programing/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/phane2004/LC-programing/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/phane2004/LC-programing/tree/master/0200-number-of-islands) |
@@ -648,4 +651,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/phane2004/LC-programing/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/phane2004/LC-programing/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
