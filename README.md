@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/phane2004/LC-programing/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0743-network-delay-time](https://github.com/phane2004/LC-programing/tree/master/0743-network-delay-time) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/phane2004/LC-programing/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1094-car-pooling](https://github.com/phane2004/LC-programing/tree/master/1094-car-pooling) |
 ## Stack
@@ -428,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0437-path-sum-iii](https://github.com/phane2004/LC-programing/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/phane2004/LC-programing/tree/master/0543-diameter-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/phane2004/LC-programing/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/phane2004/LC-programing/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/phane2004/LC-programing/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/phane2004/LC-programing/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/phane2004/LC-programing/tree/master/0802-find-eventual-safe-states) |
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/phane2004/LC-programing/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/phane2004/LC-programing/tree/master/0322-coin-change) |
 | [0695-max-area-of-island](https://github.com/phane2004/LC-programing/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/phane2004/LC-programing/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/phane2004/LC-programing/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/phane2004/LC-programing/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/phane2004/LC-programing/tree/master/0802-find-eventual-safe-states) |
@@ -465,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/phane2004/LC-programing/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/phane2004/LC-programing/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/phane2004/LC-programing/tree/master/0210-course-schedule-ii) |
+| [0743-network-delay-time](https://github.com/phane2004/LC-programing/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/phane2004/LC-programing/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/phane2004/LC-programing/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/phane2004/LC-programing/tree/master/0802-find-eventual-safe-states) |
@@ -658,4 +662,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/phane2004/LC-programing/tree/master/0127-word-ladder) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/phane2004/LC-programing/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/phane2004/LC-programing/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
